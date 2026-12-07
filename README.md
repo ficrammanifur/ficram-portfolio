@@ -1,163 +1,108 @@
-<div align="center">
-  
-# 🎨 FMN.SYS | Personal Portfolio
-**FICRAM MANIFUR FARISSA**
-*Field Engineer & IoT Developer*
+# Portofolio Ficram Manifur Farissa
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-brightgreen?style=for-the-badge)](https://ficrammanifur.github.io)
-[![Last Commit](https://img.shields.io/badge/last_update-April_2026-brightgreen?style=for-the-badge)](https://github.com/ficrammanifur)
-[![Tech Stack](https://img.shields.io/badge/Tech-HTML_|_Tailwind_|_Three.js-00599C?style=for-the-badge)](https://github.com/ficrammanifur)
-[![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
+Website portofolio statis bernuansa *scrapbook* dengan animasi presentasi **GSAP + ScrollTrigger** berbasis HTML, CSS, dan JavaScript biasa untuk **GitHub Pages**.
 
-**Electrical Field Engineer** specialized in **IoT**, **Industrial Power Systems**, and **Computer Vision**.  
-Integrating high-voltage reliability with cloud-scale intelligence.
-
-**Live Website**  
-https://ficrammanifur.github.io/ficram-portfolio/
-
-</div>
-
-
-**📍 Tangerang, Banten, Indonesia** | **🗓️ Updated April 2026**
-</div>
+Live URL: [https://ficrammanifur.github.io/ficram-portfolio/](https://ficrammanifur.github.io/ficram-portfolio/)
 
 ---
 
-## 📑 Daftar Isi
-- [✨ Features](#-features)
-- [🛠️ Teknologi yang Digunakan](#-teknologi-yang-digunakan)
-- [📁 Struktur Project](#-struktur-project)
-- [🚀 Quick Start](#-quick-start)
-- [📖 Cara Deploy](#-cara-deploy)
-- [🎨 Desain & Animasi](#-desain--animasi)
-- [📬 Kontak](#-kontak)
-- [📄 License](#-license)
+## Struktur Folder
 
----
-
-## ✨ Features
-
-- **🌌 3D Particle Background** dengan Three.js
-- **⌨️ Typing Effect** dengan GSAP
-- **🔍 Reveal Animation** saat scroll
-- **🪟 Glassmorphism UI** dengan efek hover glow
-- **📱 Fully Responsive** (Mobile & Desktop)
-- **🎨 CRT Overlay** + Scanline effect (retro cyberpunk vibe)
-- **📂 Dynamic Project Grid** dari `projects.json` (mudah ditambah)
-- **⚡ Smooth Navigation** antar halaman
-- **🔗 Social Links** terintegrasi
-- **📊 Meta Verification** (Google & Bing)
-
----
-
-## 🛠️ Teknologi yang Digunakan
-
-| Layer          | Teknologi                          | Keterangan                     |
-|----------------|------------------------------------|--------------------------------|
-| **Frontend**   | HTML5, Tailwind CSS                | Styling utama                  |
-| **Animation**  | GSAP + TextPlugin                  | Typing & reveal animation      |
-| **3D Background** | Three.js                        | Particle system + wireframe    |
-| **Interactivity** | Vanilla JavaScript              | No framework                   |
-| **Data**       | JSON                               | Projects mudah di-maintain     |
-| **Deployment** | GitHub Pages / Vercel / Netlify    | Static hosting                 |
-
----
-
-## 📁 Struktur Project
-
-```bash
-portfolio/
-├── index.html
-├── about.html
-├── projects.html
-├── contact.html
-├── assets/
-│   ├── css/
-│   │   └── style.css              # Semua custom styling + glass effect
-│   └── js/
-│       ├── main.js                # Reveal, typing, project loader
-│       └── particles.js           # Three.js background
-├── data/
-│   └── projects.json              # Tambah project di sini
-├── README.md
-├── DEPLOYMENT.md
-└── LICENSE
+```text
+index.html
+css/
+└── style.css                     # Variabel warna, tipografi, gaya polaroid & selotip
+js/
+└── main.js                       # Pembaca data/projects.json, animasi GSAP & lightbox
+data/
+└── projects.json                 # Seluruh daftar project & path foto
+assets/
+├── docs/
+│   └── cv_ficram_manifur_farissa.pdf
+└── images/
+    ├── gesture-clone-robot/
+    ├── filling-machine-iot/
+    ├── monkey-detection-system/
+    ├── wall-follower-robot/
+    ├── pastrystock-ai/
+    ├── tofico-analyzer/
+    ├── pakan-ayam-otomatis/
+    ├── dabble-motor-control/
+    ├── field-engineering/
+    └── profile/
 ```
 
 ---
 
-## 🚀 Quick Start
+## 1. Cara Menambah Project Baru
 
-### 1. Clone Repository
-```bash
-git clone https://github.com/ficrammanifur/portfolio.git
-cd portfolio
-```
+Anda **tidak perlu mengubah `index.html`, `css/style.css`, atau `js/main.js`**.
+Slide baru, variasi posisi foto (kiri, kanan, bertumpuk), warna selotip, serta tumpukan foto dibuat otomatis.
 
-### 2. Jalankan Lokal
-Cukup buka file `index.html` di browser, atau gunakan Live Server (VS Code):
-
-```bash
-# Jika pakai Python
-python -m http.server 8000
-
-# Jika pakai Node.js (http-server)
-npx http-server
-```
-
-Buka di browser: `http://localhost:8000`
-
-### 3. Tambah Project Baru
-Edit file `data/projects.json`, tambahkan object baru sesuai format:
+1. Siapkan foto dokumentasi di folder `assets/images/<nama-project>/` (gunakan **huruf kecil dan tanpa spasi**, contoh: `assets/images/smart-microfarm/panel.jpg`).
+2. Buka `data/projects.json` dan tambahkan objek baru dengan format berikut:
 
 ```json
 {
   "title": "Nama Project",
-  "desc": "Deskripsi singkat project",
-  "tags": ["ESP32", "Python", "IoT"],
-  "link": "https://github.com/ficrammanifur/..."
+  "desc": "Penjelasan singkat tentang sistem dan tujuan project.",
+  "tags": ["ESP32", "Python", "MQTT"],
+  "link": "https://github.com/ficrammanifur/nama-repo",
+  "images": [
+    "assets/images/nama-project/foto-1.jpg",
+    "assets/images/nama-project/foto-2.jpg"
+  ],
+  "caption": "Catatan tulisan tangan di bawah polaroid"
 }
 ```
 
----
-
-## 📖 Cara Deploy
-
-Lihat file **[DEPLOYMENT.md](DEPLOYMENT.md)** untuk panduan lengkap deploy ke:
-
-- GitHub Pages (gratis & recommended)
-- Vercel
-- Netlify
-- Cloudflare Pages
+> Catatan:
+> - `images` boleh berisi **0, 1, atau banyak foto**. Jika lebih dari 1, foto otomatis tampil bertumpuk dan bisa diklik untuk diperbesar.
+> - Jika `images` dikosongkan (`[]`), bingkai polaroid kosong yang rapi akan ditampilkan sampai foto ditambahkan.
+> - Opsional: Anda bisa menambahkan `"demo": "https://..."` jika ada live demo.
 
 ---
 
-## 🎨 Desain & Animasi
+## 2. Cara Mengganti atau Menambah Foto
 
-- Tema cyberpunk + glassmorphism
-- Efek CRT overlay & scanline
-- Particle system interaktif (gerak mengikuti mouse)
-- Smooth scroll & reveal animation
-- Responsive di semua device
+1. Simpan gambar baru di dalam `assets/images/<nama-project>/` dengan nama file **huruf kecil tanpa spasi** (misal `tampilan-app.png`).
+2. Tambahkan path relatifnya ke array `"images"` pada project terkait di `data/projects.json`, misalnya:
 
----
+```json
+"images": [
+  "assets/images/pastrystock-ai/tampilan-app.png"
+]
+```
 
-## 📬 Kontak
-
-- **Email**: ficramm@gmail.com
-- **GitHub**: [@ficrammanifur](https://github.com/ficrammanifur)
-- **LinkedIn**: [Ficram Manifur Farissa](https://www.linkedin.com/in/ficram-manifur-farissa-418280376)
-- **Instagram**: [@ficrammanifur](https://instagram.com/ficrammanifur)
+3. Semua path wajib **relatif** (`assets/images/...`) tanpa awalan `/` agar berjalan normal di subpath GitHub Pages (`/ficram-portfolio/`).
 
 ---
 
-## 📄 License
+## 3. Cara Mengganti Warna & Font
 
-Project ini dilisensikan di bawah **MIT License** — lihat file [LICENSE](LICENSE) untuk detail.
+Seluruh warna dan font tersimpan di bagian `:root` pada `css/style.css`:
+- `--bg`: `#F5F8FF`
+- `--ink`: `#1E2447`
+- `--accent`: `#3D6BFF`
+- `--tape-yellow`: `#FFD84D`, `--tape-mint`: `#BDEBD3`, `--tape-pink`: `#FFB4C6`
+- `--font-display`: `Bricolage Grotesque`, `--font-body`: `Figtree`, `--font-note`: `Caveat`
 
 ---
 
-<div align="center">
-Made with ❤️ by Ficram Manifur Farissa  
-**Engineering the Future from the Field to the Cloud**
-</div>
+## 4. Cara Preview Lokal & Publish ke GitHub Pages
+
+### Preview di Komputer Lokal
+Karena `js/main.js` membaca `data/projects.json` lewat `fetch()`, buka melalui server lokal (jangan langsung double-click `file://`):
+- **VS Code Live Server**: klik kanan `index.html` → **Open with Live Server**.
+- Atau jalankan `npx serve .` / `python -m http.server 8080` dari folder ini.
+
+### Publish ke GitHub Pages
+1. Pastikan seluruh isi folder ini (`index.html`, `css/`, `js/`, `data/`, `assets/`, `README.md`, `DEPLOYMENT.md`, `LICENSE`) berada di **root** repositori `ficram-portfolio`.
+2. Commit dan push ke branch `main`:
+   ```bash
+   git add .
+   git commit -m "Update scrapbook portfolio"
+   git push origin main
+   ```
+3. Di GitHub: buka **Settings → Pages** → pilih **Deploy from a branch** → Branch `main` dan folder `/ (root)` → klik **Save**.
+4. Tunggu 1–2 menit lalu akses `https://ficrammanifur.github.io/ficram-portfolio/`.
