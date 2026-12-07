@@ -1,38 +1,80 @@
 [
-    {
-        "title": "PastryStock AI",
-        "desc": "Inventory system with ARIMA stock forecasting built with Flutter and Python.",
-        "tags": ["Flutter", "Python", "ARIMA"],
-        "link": "https://github.com/ficrammanifur/flutter-project/tree/main/PastryStock"
-    },
-    {
-        "title": "Gesture Clone Robot",
-        "desc": "Human hand gesture mimic system using OpenCV and Servo control.",
-        "tags": ["Python", "OpenCV", "Arduino"],
-        "link": "https://github.com/ficrammanifur/Gesture-Clone-Robot"
-    },
-    {
-        "title": "Filling Machine IoT",
-        "desc": "ESP32 based automated filling system with MQTT web dashboard.",
-        "tags": ["ESP32", "MQTT", "Web"],
-        "link": "https://github.com/ficrammanifur/filling-machine"
-    },
-    {
-        "title": "Tofico Analyzer",
-        "desc": "MCDM Decision support system using SAW & WP algorithms.",
-        "tags": ["Python", "Data", "MCDM"],
-        "link": "https://github.com/ficrammanifur/tofico-analyzer"
-    },
-    {
-        "title": "Pakan Ayam Otomatis",
-        "desc": "Smart feeding system with ESP32 and remote web monitoring.",
-        "tags": ["IoT", "Web", "ESP32"],
-        "link": "https://github.com/ficrammanifur/Pakan-Ayam-Otomatis"
-    },
-    {
-        "title": "Dabble Motor Control",
-        "desc": "Bluetooth controlled motor system via Dabble Mobile app.",
-        "tags": ["Arduino", "Bluetooth", "Mobile"],
-        "link": "https://github.com/ficrammanifur/Control-Motor-With-DABBLE-APP"
-    }
+  {
+    "title": "PastryStock AI",
+    "desc": "Inventory system with ARIMA stock forecasting built with Flutter and Python.",
+    "tags": ["Flutter", "Python", "ARIMA"],
+    "link": "https://github.com/ficrammanifur/flutter-project/tree/main/PastryStock",
+    "images": [],
+    "caption": "PastryStock AI — Flutter & ARIMA"
+  },
+  {
+    "title": "Gesture Clone Robot",
+    "desc": "Human hand gesture mimic system using MediaPipe, OpenCV, MQTT, and ESP32 servo control.",
+    "tags": ["Python", "OpenCV", "ESP32", "MQTT"],
+    "link": "https://github.com/ficrammanifur/Gesture-Clone-Robot",
+    "images": [
+      "assets/images/gesture-clone-robot/demo.jpg",
+      "assets/images/gesture-clone-robot/wiring.jpg"
+    ],
+    "caption": "21 landmark tangan via MQTT ke 5 servo"
+  },
+  {
+    "title": "Filling Machine IoT",
+    "desc": "ESP32 based automated filling system with MQTT web dashboard. Peraih Silver Medal Pekan Inovasi Nasional 2025.",
+    "tags": ["ESP32", "MQTT", "Web"],
+    "link": "https://github.com/ficrammanifur/filling-machine",
+    "demo": "https://ficrammanifur.github.io/Filling-Machine-Web-Control/",
+    "images": [
+      "assets/images/filling-machine-iot/silver-medal.jpg"
+    ],
+    "caption": "Silver Medal — Pekan Inovasi Nasional 2025"
+  },
+  {
+    "title": "Monkey Detection System",
+    "desc": "Real-time YOLOv8 detection on Raspberry Pi 5 from webcam, video, and ESP32-CAM streams with Telegram Bot, GPIO buzzer, Gemini API, and solar monitoring.",
+    "tags": ["Raspberry Pi 5", "YOLOv8", "ESP32-CAM", "Gemini API"],
+    "link": "https://github.com/ficrammanifur",
+    "images": [
+      "assets/images/monkey-detection-system/live-detection.jpg",
+      "assets/images/monkey-detection-system/hardware-panel.jpg",
+      "assets/images/monkey-detection-system/dataset-preview.jpg"
+    ],
+    "caption": "Deteksi monyet real-time di Raspberry Pi 5"
+  },
+  {
+    "title": "Tofico Analyzer",
+    "desc": "MCDM Decision support system using SAW & WP algorithms.",
+    "tags": ["Python", "Data", "MCDM"],
+    "link": "https://github.com/ficrammanifur/tofico-analyzer",
+    "demo": "https://fidelmutiara.github.io/tofico-analyzer/",
+    "images": [],
+    "caption": "Tofico Analyzer — SAW & WP"
+  },
+  {
+    "title": "Pakan Ayam Otomatis",
+    "desc": "Smart feeding system with ESP32 and remote web monitoring.",
+    "tags": ["IoT", "Web", "ESP32"],
+    "link": "https://github.com/ficrammanifur/Pakan-Ayam-Otomatis",
+    "demo": "https://ficrammanifur.github.io/Pakan-Ayam-Otomatis/",
+    "images": [],
+    "caption": "Sistem Pakan Ayam Otomatis ESP32"
+  },
+  {
+    "title": "Dabble Motor Control",
+    "desc": "Bluetooth controlled motor system via Dabble Mobile app.",
+    "tags": ["Arduino", "Bluetooth", "Mobile"],
+    "link": "https://github.com/ficrammanifur/Control-Motor-With-DABBLE-APP",
+    "images": [],
+    "caption": "Kontrol motor Bluetooth via Dabble"
+  },
+  {
+    "title": "Wall Follower Autonomous Robot",
+    "desc": "Autonomous wall-following robot awarded 2nd Place (Juara 2) at Embedded System Competition 2025, Universitas Gunadarma.",
+    "tags": ["Embedded", "Robotics", "Wall Follower"],
+    "link": "https://github.com/ficrammanifur",
+    "images": [
+      "assets/images/wall-follower-robot/juara-2.jpg"
+    ],
+    "caption": "Juara 2 — Embedded System Competition 2025"
+  }
 ]
